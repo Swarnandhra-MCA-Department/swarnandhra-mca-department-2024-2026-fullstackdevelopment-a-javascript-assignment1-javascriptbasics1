@@ -3,11 +3,11 @@
 
 // Exercise 1: Create a variable called 'myName' with your name
 // TODO: Write your code here
-let myName = ""; // Student puts their name here
+let myName = "Rama Bhadra Rao Maddu"; // Student puts their name here
 
 // Exercise 2: Create a variable called 'myAge' with your age
 // TODO: Write your code here
-let myAge = 0; // Student puts their age here
+let myAge = 45; // Student puts their age here
 
 // Exercise 3: Create a function that adds two numbers
 // TODO: Complete this function
@@ -26,3 +26,4 @@ module.exports = {
     addNumbers,
     favoriteColors
 };
+
